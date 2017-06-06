@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+To design an app to store plays for the football team. This app will make sure players are up to date on the essential plays they need to know
 
 #### Audience
-[who is this app targeting?]
+the football team, they will be highschool age males, and will download the app because they are todl to.
 
 #### Experience
-[how will your users interact with this app?]
+they will download the app and experience it throught a mobile device.
 
 [Back to top ^](#)
 
@@ -35,49 +35,50 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* there will be a home screen which will contain a thubnail and name of each play, with all plays listed
+*there will be the page for each play which will contain the specified play and a short discription of special insrtuctshiones if they are necesayr
+*there will also be a page to edit the plays, whcich will be identicle to the one that displays the plays, except this willbe editable
 
 #### External services
-* [list which APIs or external services will your app use?]
+* none
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * playview
+  * playtableview
 * View Controllers
-  * [list all view controllers you will need]
+  * playtableviewcontroller.swift
+  * playviewcontroller.swift
 * Other Classes
-  * [list any other classes you will need]
+  * play.swift
+  * appdelegates.swift
+  * assets.xcassets
+  * info.plist
 
 #### Data models
-* [list all Parse data models your app will need]
+* data -> page -> user's brain
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+the app not crashing
 
 #### Week 1
-_planing your app_
-* [goals for the week]
+_planing yo app 
 
 #### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+_finishing a usable build for yo app
 
 #### Week 3
-* [goals for the week]
+* starting over and planning football app
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
-
+* build football app
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* hurredly make design documentation
 
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
